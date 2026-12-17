@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فاطمه محمودپور | کلاس آنلاین ناز 🍓</title>
+<style>
+*{box-sizing:border-box;font-family:Vazirmatn,Tahoma,sans-serif}
+body{margin:0;background:linear-gradient(180deg,#fff7fb,#ede9ff,#fffbef);color:#3c3348}
+header{background:linear-gradient(135deg,#ffc7dd,#c9b6ff,#a8e6ff,#bff3c9,#ffe9a8);padding:20px 12px;text-align:center;border-radius:0 0 28px 28px}
+header h1{margin:0;font-size:24px;color:#4a2b6b}
+.links{display:flex;gap:7px;justify-content:center;flex-wrap:wrap;margin-top:8px}
+.links a{text-decoration:none;font-weight:800;padding:8px 12px;border-radius:999px;border:2px solid #fff;background:#ffffffee;color:#5b21b6;font-size:12px}
+nav{position:sticky;top:0;z-index:20;background:#ffffffe9;display:flex;gap:6px;overflow-x:auto;padding:8px;border-bottom:2px solid #f0c6ff}
+nav button{white-space:nowrap;border:0;background:#f5ecff;color:#5b21b6;padding:8px 12px;border-radius:999px;font-weight:700;font-size:12.5px;cursor:pointer}
+nav button.on{background:#8b5cf6;color:#fff}
+nav button.hot{background:#ef4444;color:#fff}
+main{max-width:1080px;margin:auto;padding:10px}
+.card{background:#fff;border-radius:20px;padding:12px;margin:9px 0;box-shadow:0 6px 18px #c4b5fd33;border:2px solid #f3e8ff}
+.card h2{margin:4px 0 10px;color:#6d28d9;font-size:17px}
+input,select,textarea{width:100%;padding:9px;border-radius:13px;border:2px solid #d8b4fe;background:#fdfaff;margin:5px 0;color:#3c3348}
+button.btn{background:linear-gradient(90deg,#a78bfa,#f472b6);color:#fff;border:0;border-radius:13px;padding:9px 15px;font-weight:800;cursor:pointer}
+button.ghost{background:#f5f3ff;color:#5b21b6;border:2px solid #ddd6fe;border-radius:13px;padding:7px 10px;cursor:pointer}
+.toolbar{display:flex;gap:7px;flex-wrap:wrap}.toolbar>*{flex:1;min-width:135px}
+video,iframe{width:100%;border-radius:14px;display:block;border:0;background:#000}iframe{height:230px}video{max-height:360px}
+video.shortV{height:320px;object-fit:cover}
+.badge{display:inline-block;background:#fef3c7;border-radius:999px;padding:3px 10px;font-size:12px;margin:2px}
+.sec{display:none}.sec.on{display:block}
+.sizeTag{font-size:11px;background:#e0e7ff;border-radius:999px;padding:2px 8px}
+.priceTag{font-size:12px;background:#dcfce7;border-radius:999px;padding:3px 10px;font-weight:800;color:#166534}
+.lockBox{background:#fff7ed;border:2px dashed #fb923c;border-radius:14px;padding:10px;text-align:center;line-height:2}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:10px}
+.g{border-radius:18px;padding:12px 6px;text-align:center;cursor:pointer;border:3px solid #fff}
+.g b{display:block}.help{background:#fffbef;border:2px dashed #a78bfa;border-radius:14px;padding:10px;font-size:13px;line-height:2}
+.att{display:flex;justify-content:space-between;align-items:center;background:#f9f7ff;border:1px solid #e9e0ff;border-radius:11px;padding:6px 9px;margin:5px 0;gap:6px}
+.hidden{display:none!important}.stories{display:flex;gap:10px;overflow-x:auto;padding:6px 2px}
+.story{width:76px;text-align:center;cursor:pointer;flex-shrink:0}.story .c{width:66px;height:66px;border-radius:50%;padding:3px;background:linear-gradient(135deg,#f472b6,#a78bfa,#22d3ee);margin:auto}.story .i{width:100%;height:100%;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;border:3px solid #fff}
+#storyView{position:fixed;inset:0;background:#000d;display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
+#storyBox{max-width:380px;width:100%;border-radius:22px;padding:22px 16px;text-align:center;color:#4a2b6b;min-height:340px}
+.toolbox{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}.tool{background:#fffdf7;border:2px solid #ffe9a8;border-radius:17px;padding:10px}
+#board{width:100%;background:#fff;border:3px solid #a78bfa;border-radius:16px;touch-action:none}
+/* اتاق اسکای رومی ناز */
+.room-shell{background:linear-gradient(180deg,#fff0f6,#ede9fe);border-radius:26px;border:3px solid #fff;overflow:hidden;box-shadow:0 10px 30px #f9a8d455}
+.room-top{display:flex;gap:8px;align-items:center;justify-content:space-between;background:linear-gradient(90deg,#6d28d9,#ec4899);color:#fff;padding:10px 12px;flex-wrap:wrap}
+.room-top b{font-size:14px}.room-top .tm{background:#ffffff2e;border-radius:999px;padding:4px 12px;font-size:13px}
+.room-top button{border:0;border-radius:999px;padding:7px 12px;font-weight:800;cursor:pointer;background:#fff;color:#6d28d9;font-size:12.5px}
+.room-body{display:grid;grid-template-columns:270px 1fr 62px;gap:8px;padding:8px}
+@media(max-width:820px){.room-body{grid-template-columns:1fr}.room-tools{flex-direction:row!important;overflow-x:auto}}
+.room-side{display:flex;flex-direction:column;gap:8px}
+.usersBox{background:#fff;border-radius:18px;padding:8px;max-height:320px;overflow:auto;border:2px solid #f5d0fe}
+.uCard{display:flex;gap:8px;align-items:center;background:#faf5ff;border:2px solid #ede9fe;border-radius:14px;padding:6px;margin:5px 0}
+.uCard img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid #f472b6}
+.uAv{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:27px;background:#fce7f3;border:2px solid #f472b6;flex-shrink:0}
+.uCard small{font-size:11px;opacity:.8}
+.room-center{background:#fff;border-radius:18px;padding:8px;border:2px solid #ddd6fe}
+#liveBoard{width:100%;height:420px;border-radius:14px;border:3px solid #c4b5fd;touch-action:none;background:#fff}
+#liveBoard.dark{background:#171321}
+.room-tools{display:flex;flex-direction:column;gap:6px;background:#fff;border-radius:18px;padding:6px;border:2px solid #ddd6fe;align-items:center}
+.toolBtn{border:0;background:#f5f3ff;border-radius:14px;padding:9px 6px;font-size:18px;cursor:pointer;width:100%}
+.toolBtn.on{background:#8b5cf6;color:#fff}
+.toolBtn small{display:block;font-size:9px}
+.chat{height:200px;overflow:auto;background:#fff;border-radius:14px;border:2px solid #f3e8ff;padding:8px;display:flex;flex-direction:column;gap:6px;margin:6px 0}
+.chat div{background:#f5f3ff;border-radius:11px;padding:6px 9px;font-size:13px}
+.chat audio{width:100%}
+.talkBar{background:#fef3c7;border:2px solid #f59e0b;border-radius:14px;padding:8px;text-align:center;font-size:13px;margin:6px 0}
+.emojiRow{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}.emojiRow button{font-size:19px;background:#fff;border:2px solid #f3e8ff;border-radius:10px;cursor:pointer;padding:4px 8px}
+.vidRow{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0}@media(max-width:600px){.vidRow{grid-template-columns:1fr}}
+.vidRow video{height:150px;object-fit:cover}
+.ownerCard{background:linear-gradient(135deg,#fef3c7,#fde68a);border:2px solid #f59e0b;border-radius:16px;padding:10px;text-align:center}
+.stuCard{background:#f0fdf4;border:2px solid #86efac;border-radius:16px;padding:10px;text-align:center}
+.shortsRow{display:flex;gap:10px;overflow-x:auto;padding:6px 2px}
+.shortCard{min-width:180px;max-width:180px;background:#111;color:#fff;border-radius:16px;overflow:hidden;border:3px solid #f472b6}
+.shortCard video{height:260px;object-fit:cover;border-radius:0}.shortCard .inf{padding:7px;font-size:12px}
+.p1{background:#ffe4ec}.p2{background:#e9e0ff}.p3{background:#d9f2ff}.p4{background:#d9fbe3}.p5{background:#fff3bf}.p6{background:#ffe8cc}.p7{background:#e0f7fa}.p8{background:#f3e8ff}.p9{background:#fce7f3}.p10{background:#dcfce7}.p11{background:#fef9c3}.p12{background:#e0e7ff}
+footer{text-align:center;padding:18px;font-size:13px;line-height:2}
+</style>
+</head>
+<body>
+<header>
+<h1>🍓 فاطمه محمودپور | دنیای شاد ریاضی 🍓</h1>
+<p>اول تا دوازدهم • حضوری بابل و امیرکلا + کلاس آنلاین ناز</p>
+<div class="links">
+<a href="tel:09046654878">📞 09046654878</a>
+<a href="https://instagram.com/tacher_fatemehmpr" target="_blank">📸 اینستاگرام</a>
+<a href="https://t.me/teacher_fatemehmpr" target="_blank">✈️ کانال تلگرام</a>
+<a href="https://t.me/teacher_fatemehmprr" target="_blank">💬 @teacher_fatemehmprr</a>
+</div>
+</header>
+<nav id="nv">
+<button class="on" data-s="home">🏠 خانه</button>
+<button data-s="online" class="hot">🔴 کلاس آنلاین</button>
+<button data-s="grades">🎒 پایه‌ها</button>
+<button data-s="shorts">⚡ کوتاه</button>
+<button data-s="videos">🎬 بلند</button>
+<button data-s="boardS">🖊️ تخته</button>
+<button data-s="tools">🧮 ابزار</button>
+<button data-s="teacher">👩‍🏫 معلم</button>
+<button data-s="student">🧒 دانش‌آموز</button>
+<button data-s="admin">🔐 مدیریت</button>
+</nav>
+<main>
+<div id="home" class="sec on">
+<div class="card"><b>👋 ورود با نام و نام خانوادگی:</b>
+<div class="toolbar"><input id="stuFirst" placeholder="نام..."><input id="stuLast" placeholder="نام خانوادگی..."></div>
+<div class="toolbar"><select id="stuGrade"></select><button class="btn" onclick="saveStu()">ثبت من ✨</button></div>
+<div id="stuHello" style="margin-top:8px"></div>
+<p style="font-size:12px">👑 مالکان: فاطمه محمودپور و مجتبی محمدی — سازنده: مجتبی محمدی</p>
+</div>
+<div class="card" style="background:linear-gradient(135deg,#ffe4ec,#e0e7ff);text-align:center"><h2>🔴 کلاس آنلاین ناز مثل اسکای‌روم ولی بامزه 🍓</h2><div id="homeLive"></div><button class="btn" onclick="goS('online')">ورود به اتاق کلاس 🎓</button><p style="font-size:12px">اسم + عکس + کاراکترت میاد، معلم صدا می‌فرسته، تخته لایو وسطه</p></div>
+<div class="card"><h2>🌈 استوری‌ها</h2><div class="stories" id="homeStories"></div></div>
+<div class="card"><h2>⚡ کوتاه‌ها</h2><div class="shortsRow" id="shortsPreview"></div></div>
+<div class="card"><h2>🎬 بلندها</h2><div id="lastV"></div></div>
+</div>
+
+<div id="online" class="sec">
+<div class="card" id="joinBox" style="border-color:#f472b6">
+<h2>🎓 ورود به اتاق کلاس با اسم + عکس + کاراکتر</h2>
+<div class="toolbar"><input id="onFirst" placeholder="نام..."><input id="onLast" placeholder="نام خانوادگی..."></div>
+<div class="toolbar"><select id="onEmoji"><option value="🍓">🍓 توت‌فرنگی</option><option value="🐰">🐰 خرگوشی</option><option value="🦊">🦊 روباهی</option><option value="🐼">🐼 پاندا</option><option value="🐱">🐱 پیشی</option><option value="🌸">🌸 گلی</option><option value="⭐">⭐ ستاره</option><option value="🦄">🦄 تک‌شاخ</option></select>
+<div><input type="file" id="onPhoto" accept="image/*" onchange="handlePhoto(this)"><div style="font-size:12px">عکس خودت (اختیاری):</div><img id="onPhotoPrev" style="width:60px;height:60px;border-radius:50%;border:2px solid #f472b6;object-fit:cover;display:none"></div>
+</div>
+<button class="btn" onclick="joinOnline()">ورود به کلاس ✨</button>
+<p style="font-size:12px;line-height:2">اگه بنویسی <b>فاطمه محمودپور</b> یا <b>مجتبی محمدی</b> به‌عنوان 👑 مالک و معلم وارد میشی و می‌تونی حرف بزنی، بنویسی، ویس بدی. بقیه دانش‌آموزن و اسم و عکسشون برای همه میاد که کی اومده کی نیومده.</p>
+</div>
+
+<div class="room-shell hidden" id="roomBox">
+<div class="room-top">
+<div><b id="roomTitleTop">🍓 اتاق شاد ریاضی</b><div class="tm">⏱ <span id="roomTimer">00:00</span> • <span id="roomCount">0 نفر</span></div></div>
+<div style="display:flex;gap:6px;flex-wrap:wrap">
+<button onclick="toggleMicTop()">🎙️ میکروفون</button>
+<button onclick="startCam()">📷 دوربین</button>
+<button onclick="shareScr()">🖥️ شیر</button>
+<button onclick="leaveOnline()">🚪 خروج</button>
+</div>
+</div>
+<div id="talkBar" class="talkBar" style="margin:8px">😴 هنوز معلم حرف نمی‌زند</div>
+<div class="room-body">
+<div class="room-side">
+<div style="background:#fff;border-radius:18px;padding:8px;border:2px solid #ddd6fe">
+<b>🧒 کاربران (<span id="uNum">0</span>) — کی اومده؟</b>
+<div class="usersBox" id="onlineUsers"></div>
+<b style="font-size:12px">❌ نیومده‌ها:</b><div id="absentBox" style="font-size:12px">همه اومدن 🎉</div>
+<div id="handsBox" style="font-size:12px"></div>
+</div>
+<div style="background:#fff;border-radius:18px;padding:8px;border:2px solid #fbcfe8">
+<b>💬 چت + ویس معلم 🎧</b>
+<div class="emojiRow">
+<button onclick="addEmoji('❤️')">❤️</button><button onclick="addEmoji('👏')">👏</button><button onclick="addEmoji('😍')">😍</button><button onclick="addEmoji('🌸')">🌸</button><button onclick="addEmoji('🎉')">🎉</button><button onclick="addEmoji('✋')">✋</button><button onclick="addEmoji('✅')">✅</button><button onclick="addEmoji('❓')">❓</button>
+</div>
+<div class="chat" id="chatBox2"></div>
+<div class="toolbar"><input id="chatI2" placeholder="پیام..."><button class="btn" onclick="sendChat2()">ارسال</button></div>
+<div class="toolbar"><button class="ghost" id="recBtn" onclick="recVoiceToggle()">🎙️ ضبط ویس</button><button class="ghost" onclick="raiseHand()">✋ دست</button></div>
+<div class="vidRow"><div><video id="myVid" autoplay muted playsinline controls></video><div style="font-size:11px" id="micState">تصویر من</div></div><div><video id="teacherVid" autoplay playsinline controls></video><div style="font-size:11px">معلم 👩‍🏫</div></div></div>
+</div>
+</div>
+<div class="room-center">
+<div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-bottom:6px">
+<span style="font-size:13px">🖊️ تخته لایو:</span>
+<input type="color" id="lbColor" value="#ff2d78" style="max-width:60px">
+<input type="range" id="lbSize" min="2" max="22" value="5" style="max-width:110px">
+<button class="ghost" onclick="boardModeToggle()">🌙 مشکی/سفید</button>
+<button class="ghost" onclick="lbSave()">⬇ عکس</button>
+<button class="ghost" onclick="undoBoard()">↩ برگشت</button>
+</div>
+<canvas id="liveBoard" width="900" height="430"></canvas>
+<p style="font-size:12px" id="boardHint">فقط مالک می‌نویسد، بچه‌ها می‌بینن 👀</p>
+<div class="card" id="teacherTools" style="display:none;border-color:#8b5cf6">
+<b>👑 ابزار مالک</b>
+<div class="toolbar"><button class="btn" onclick="teacherCam()">📷 دوربین معلم</button><button class="ghost" onclick="teacherTalk()">🔴 حرف بزن / قطع کن</button><button class="ghost" onclick="clearChat2()">🗑 چت</button><button class="ghost" onclick="clearHands()">🙌 دست‌ها پایین</button></div>
+<div class="toolbar"><input id="pollQ" placeholder="سوال نظرسنجی"><input id="pollA" placeholder="گزینه ۱"><input id="pollB" placeholder="گزینه ۲"><button class="btn" onclick="newPoll()">📊 نظرسنجی</button></div>
+<div id="pollBox"></div>
+<div class="toolbar"><button class="ghost" onclick="kickAllStu()">🚪 بیرون همه</button><button class="ghost" onclick="saveAttFromOnline()">📝 ثبت حضور</button><button class="ghost" onclick="goS('admin')">🎬 ویدیوها</button></div>
+</div>
+</div>
+<div class="room-tools" id="vTools">
+<button class="toolBtn on" onclick="setTool('pen',this)">✏️<small>قلم</small></button>
+<button class="toolBtn" onclick="setTool('hi',this)">🖍️<small>هایلایت</small></button>
+<button class="toolBtn" onclick="setTool('line',this)">📏<small>خط</small></button>
+<button class="toolBtn" onclick="setTool('rect',this)">⬛<small>مربع</small></button>
+<button class="toolBtn" onclick="setTool('cir',this)">⭕<small>دایره</small></button>
+<button class="toolBtn" onclick="setTool('text',this)">A<small>متن</small></button>
+<button class="toolBtn" onclick="setTool('er',this)">🧽<small>پاک‌کن</small></button>
+<button class="toolBtn" onclick="lbClear()">🗑️<small>پاک همه</small></button>
+</div>
+</div>
+</div>
+<div class="card"><h2>📅 کلاس حضوری و آنلاین</h2><p style="font-size:13px">ثبت‌نام 09046654878 • تلگرام <span dir="ltr">@teacher_fatemehmprr</span> • <a href="https://t.me/teacher_fatemehmpr" target="_blank">https://t.me/teacher_fatemehmpr</a> • <a href="https://t.me/teacher_fatemehmprr" target="_blank">گفت‌وگو</a></p><div id="liveInfo"></div></div>
+</div>
+
+<div id="grades" class="sec"><div class="card"><h2>🎒 پایه‌ها</h2><div class="toolbar"><input id="gSearch" placeholder="جست‌وجو..." oninput="renderGrades()"></div></div><div class="grid" id="gradeGrid"></div><div class="card"><h2 id="gradeTitle"></h2><div id="gradeVideos"></div></div></div>
+<div id="shorts" class="sec"><div class="card"><h2>⚡ کوتاه‌ها</h2><div class="toolbar"><select id="sGrade"><option value="all">همه پایه‌ها</option></select></div></div><div id="shortsList"></div></div>
+<div id="videos" class="sec"><div class="card"><h2>🎬 بلندها • رایگان / پولی</h2><div class="toolbar"><select id="fGrade"><option value="all">همه پایه‌ها</option></select><select id="fFree" onchange="renderVideos()"><option value="all">همه</option><option value="free">🎁 رایگان</option><option value="paid">💰 پولی</option></select></div><div class="toolbar"><input id="fQ" placeholder="جست‌وجو..." oninput="renderVideos()"></div><div id="priceInfo" style="font-size:13px"></div><p id="storeInfo" style="font-size:12px"></p></div><div id="allVideos"></div></div>
+<div id="boardS" class="sec"><div class="card"><h2>🖊️ تخته تمرینی</h2><div class="toolbar"><input type="color" id="bColor" value="#7c3aed" style="max-width:70px"><input type="range" id="bSize" min="2" max="20" value="4" style="max-width:140px"><button class="btn" onclick="bText()">متن ✏️</button><button class="ghost" onclick="bClear()">پاک 🧹</button><button class="ghost" onclick="bSave()">ذخیره ⬇</button></div><canvas id="board" width="900" height="430"></canvas><div class="toolbar"><button class="ghost" onclick="bMode='pen'">🖊️ قلم</button><button class="ghost" onclick="bMode='er'">🧽 پاک‌کن</button></div></div></div>
+<div id="tools" class="sec"><div class="card"><h2>🧮 ابزار ریاضی</h2></div><div class="toolbox"><div class="tool"><b>🧮 حساب</b><input id="cI" placeholder="12*8-5" dir="ltr"><button class="btn" onclick="doCalc()">حساب</button><p id="cO"></p></div><div class="tool"><b>✖️ ضرب</b><p id="mulQ">؟</p><div class="toolbar"><input id="mulA" type="number"><button class="btn" onclick="mulCheck()">بزن</button></div><button class="ghost" onclick="mulNew()">جدید 🎲</button><p id="mulO"></p></div><div class="tool"><b>🍰 کسر</b><div class="toolbar"><input id="frA" type="number" value="1"><input id="frB" type="number" value="4"></div><button class="btn" onclick="doFra()">تبدیل</button><p id="frO"></p></div><div class="tool"><b>📐 مساحت</b><select id="shS"><option value="sq">مربع</option><option value="rec">مستطیل</option><option value="tri">مثلث</option><option value="cir">دایره</option></select><div class="toolbar"><input id="shA" type="number" value="5"><input id="shB" type="number" value="4"></div><button class="btn" onclick="doShape()">حساب</button><p id="shO"></p></div></div></div>
+<div id="teacher" class="sec"><div class="card"><h2>👩‍🏫 مالکان</h2><div id="teacherGate"></div><div class="toolbar"><button class="btn" onclick="goS('admin')">🔐 پنل</button><button class="ghost" onclick="goS('online')">🔴 کلاس</button></div></div><div class="card"><h2>📝 حضوروغیاب</h2><div class="toolbar"><input id="attN" placeholder="نام و نام خانوادگی..."><button class="btn" onclick="attAdd()">افزودن</button></div><div id="attList"></div></div><div class="card"><h2>💯 نمره</h2><div class="toolbar"><input id="scN" placeholder="نام..."><input id="scV" type="number" placeholder="از ۲۰"><button class="btn" onclick="scAdd()">ثبت</button></div><div id="scList"></div><div id="topList"></div></div><div class="card"><h2>📩 تکالیف</h2><div id="subAdmin"></div></div></div>
+<div id="student" class="sec"><div class="card"><h2>🧒 دانش‌آموز</h2><div id="stuHW"></div></div><div class="card"><h2>📓 دفتر من</h2><textarea id="myNote" placeholder="نکته‌ها..."></textarea></div><div class="card"><h2>📤 تکلیف</h2><input id="subN" placeholder="نام و نام خانوادگی..."><textarea id="subT" placeholder="جواب..."></textarea><button class="btn" onclick="subSend()">ارسال</button><p id="subO"></p><div id="subList"></div></div><div class="card"><h2>🎯 آزمون</h2><button class="btn" onclick="quizNew()">شروع 🎲</button><div id="quizBox"></div></div></div>
+<div id="admin" class="sec">
+<div class="card loginBox" id="loginBox"><h2>🔐 ورود مالکان</h2><p>فقط <b>فاطمه محمودپور</b> و <b>مجتبی محمدی</b></p><div class="toolbar"><input id="adFirst" placeholder="نام"><input id="adLast" placeholder="نام خانوادگی"></div><button class="btn" onclick="login()">ورود 👑</button><p id="pwE" style="color:#dc2626"></p></div>
+<div class="card hidden" id="panel">
+<h2>👑 پنل • <span id="adminWho"></span></h2><div id="dashBox" style="font-size:13px"></div>
+<h2>⚙️ کارت و تلگرام (مدیر انتخاب می‌کند)</h2>
+<div class="toolbar"><input id="setCard" placeholder="شماره کارت..."><input id="setCardName" placeholder="نام صاحب کارت..."></div>
+<div class="toolbar"><input id="setTgId" placeholder="@teacher_fatemehmprr" dir="ltr"><input id="setTgLink" placeholder="https://t.me/..." dir="ltr"></div>
+<button class="btn" onclick="saveSettings()">💾 ذخیره</button><p id="setM"></p>
+<h2>🎬 ویدیو با لینک • کوتاه/بلند • پولی/رایگان</h2>
+<input id="vT" placeholder="عنوان..."><select id="vG"></select>
+<div class="toolbar"><select id="vType"><option value="long">🎬 بلند</option><option value="short">⚡ کوتاه</option></select><select id="vFree" onchange="document.getElementById('vPrice').style.display=this.value=='paid'?'block':'none'"><option value="free">🎁 رایگان</option><option value="paid">💰 پولی</option></select></div>
+<input id="vPrice" type="number" placeholder="قیمت تومان..." style="display:none">
+<input id="vL" placeholder="لینک..." dir="ltr"><textarea id="vD" placeholder="توضیح..."></textarea>
+<button class="btn" onclick="addVideoLink()">💾 ذخیره</button><p id="vM"></p>
+<h2>📁 آپلود تا ۱۰۰ مگ</h2><input type="file" id="vF" accept="video/*,.mp4,.mov,.mkv"><button class="btn" onclick="addVideoFile()">📤 آپلود</button><p id="vFM"></p><p id="storeUse" style="font-size:12px"></p>
+<h2>🌈 استوری</h2><div class="toolbar"><input id="sT" placeholder="عنوان..."><select id="sC"><option value="#ffe4ec">صورتی</option><option value="#e9e0ff">بنفش</option><option value="#d9f2ff">آبی</option><option value="#d9fbe3">سبز</option><option value="#fff3bf">زرد</option></select><button class="btn" onclick="addStory()">ثبت</button></div>
+<h2>🔴 کلاس جدید</h2><div class="toolbar"><input id="lT" placeholder="عنوان کلاس..."><input id="lD" type="datetime-local"></div><button class="btn" onclick="setLive()">ثبت</button>
+<h2>📝 تکلیف</h2><input id="hT" placeholder="متن تکلیف..."><button class="btn" onclick="hwAdd()">ثبت</button>
+<h2>📋 ویدیوها</h2><div id="adminList"></div>
+<button class="ghost" onclick="logout()">خروج</button>
+</div>
+</div>
+</main>
+<div id="storyView" onclick="closeStory()"><div id="storyBox"></div></div>
+<footer>با 💜 برای بچه‌های خانم فاطمه محمودپور<br>👑 مالکان: فاطمه محمودپور و مجتبی محمدی • سازنده: مجتبی محمدی<br>📞 09046654878 • <span dir="ltr">@teacher_fatemehmprr</span> • <a href="https://t.me/teacher_fatemehmpr" target="_blank">https://t.me/teacher_fatemehmpr</a></footer>
+<script>
+function $(s){return document.querySelector(s)}
+function G(k,d){try{var v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}}
+function S(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+var grades=["اول دبستان","دوم دبستان","سوم دبستان","چهارم دبستان","پنجم دبستان","ششم دبستان","هفتم","هشتم","نهم","دهم","یازدهم","دوازدهم"];
+var cur=1,isAdmin=false,myRole='student',myName='',myAv='🍓',joinT=null,timerIv=null,boardTool='pen',boardDark=false;
+function norm(s){return (s||'').replace(/ي/g,'ی').replace(/ك/g,'ک').replace(/\s+/g,' ').trim()}
+function isOwnerName(fn,ln){var full=norm(fn+' '+ln);var f=full.indexOf('فاطمه')>-1&&(full.indexOf('محمودپور')>-1||full.indexOf('محمدپور')>-1);var m=(full.indexOf('مجتبی')>-1||full.indexOf('مجتمع')>-1)&&full.indexOf('محمدی')>-1;return f||m}
+function currentUser(){return G('stu',{f:'',l:'',g:'1'})}
+function isOwnerCurrent(){var u=currentUser();if(isOwnerName(u.f,u.l))return true;if(isAdmin||myRole=='teacher')return true;return false}
+(function(){var s=$('#stuGrade'),f=$('#fGrade'),v=$('#vG'),sg=$('#sGrade');grades.forEach(function(g,i){var n=i+1;var a=document.createElement('option');a.value=n;a.textContent='پایه '+g;s.appendChild(a);var b=document.createElement('option');b.value=n;b.textContent='پایه '+g;f.appendChild(b);var c=document.createElement('option');c.value=n;c.textContent='پایه '+g;v.appendChild(c);if(sg){var d=document.createElement('option');d.value=n;d.textContent='پایه '+g;sg.appendChild(d)}});f.onchange=function(){renderVideos()};if(sg)sg.onchange=function(){renderShorts()}})();
+var btns=document.querySelectorAll('#nv button');
+function goS(id){btns.forEach(function(x){x.classList.remove('on')});document.querySelectorAll('.sec').forEach(function(s){s.classList.remove('on')});document.getElementById(id).classList.add('on');var b=document.querySelector('[data-s="'+id+'"]');if(b)b.classList.add('on');window.scrollTo(0,0)}
+btns.forEach(function(b){b.onclick=function(){goS(b.dataset.s)}});
+function saveStu(){var f=$('#stuFirst').value.trim(),l=$('#stuLast').value.trim();if(!f||!l){alert('نام و نام خانوادگی لازم است');return}S('stu',{f:f,l:l,g:$('#stuGrade').value});hello()}
+function hello(){var s=G('stu',{f:'',l:'',g:'1'});if(s.f){$('#stuGrade').value=s.g;$('#stuFirst').value=s.f;$('#stuLast').value=s.l;cur=parseInt(s.g||'1');if(isOwnerName(s.f,s.l)){isAdmin=true;myRole='teacher';myName=s.f+' '+s.l;$('#stuHello').innerHTML='<div class="ownerCard">👑 سلام مالک! '+s.f+' '+s.l+' دسترسی کامل داری.</div>';openPanel()}else{$('#stuHello').innerHTML='<div class="stuCard">🌸 '+s.f+' '+s.l+' عزیز پایه '+grades[s.g-1]+'!</div>'}}cur=parseInt(s.g||'1')}
+if(!localStorage.getItem('fm_settings'))S('fm_settings',{card:'6037-0000-0000-0000',cardName:'فاطمه محمودپور',tgId:'@teacher_fatemehmprr',tgLink:'https://t.me/teacher_fatemehmpr'});
+if(localStorage.getItem('fm_links')==null)S('fm_links',[]);else{try{var _o=G('fm_links',[]);var _n=_o.filter(function(v){return !(v.t&&(v.t.indexOf('خوش آمد')>-1||v.t.indexOf('ضرب دو رقمی')>-1))});if(_n.length!=_o.length)S('fm_links',_n)}catch(e){}}
+if(!localStorage.getItem('fm_st'))S('fm_st',[{t:'خوش برگشتی 🌸',c:'#fff3bf',x:'کلاس آنلاین ناز فعال شد!'}]);
+if(!localStorage.getItem('fm_live'))S('fm_live',{t:'کلاس آنلاین ریاضی — رفع اشکال',l:'',d:''});
+if(!localStorage.getItem('fm_hw'))S('fm_hw',[{t:'تمرین صفحه ۴۰ — ۵ مسئله اول'}]);
+function getSettings(){return G('fm_settings',{card:'',cardName:'',tgId:'@teacher_fatemehmprr',tgLink:'https://t.me/teacher_fatemehmpr'})}
+function saveSettings(){S('fm_settings',{card:$('#setCard').value,cardName:$('#setCardName').value,tgId:$('#setTgId').value,tgLink:$('#setTgLink').value});$('#setM').textContent='✅ ذخیره شد!';renderVideos();renderShorts()}
+function loadSettings(){var s=getSettings();if($('#setCard')){$('#setCard').value=s.card||'';$('#setCardName').value=s.cardName||'';$('#setTgId').value=s.tgId||'';$('#setTgLink').value=s.tgLink||''}}
+var db=null,urlCache={};
+function openDB(){return new Promise(function(res){try{var r=indexedDB.open('fateme100_db',1);r.onupgradeneeded=function(e){var d=e.target.result;if(!d.objectStoreNames.contains('videos'))d.createObjectStore('videos',{keyPath:'id',autoIncrement:true})};r.onsuccess=function(e){db=e.target.result;res()};r.onerror=function(){res()}}catch(e){res()}})}
+function dbAdd(v){return new Promise(function(res,rej){try{var tx=db.transaction('videos','readwrite');var q=tx.objectStore('videos').add(v);q.onsuccess=function(){res()};q.onerror=rej}catch(e){rej(e)}})}
+function dbAll(){return new Promise(function(res){if(!db)return res([]);try{var tx=db.transaction('videos','readonly');var out=[];tx.objectStore('videos').openCursor().onsuccess=function(e){var c=e.target.result;if(c){out.push(c.value);c.continue()}else res(out)}}catch(e){res([])}})}
+function dbDel(id){return new Promise(function(res){var tx=db.transaction('videos','readwrite');tx.objectStore('videos').delete(id).onsuccess=function(){delete urlCache[id];res()}})}
+function blobUrl(o){if(!urlCache[o.id]){try{urlCache[o.id]=URL.createObjectURL(o.blob)}catch(e){return ''}}return urlCache[o.id]}
+function isYT(u){return u&&u.indexOf('youtu')>-1}
+function ytE(u){var id='';if(u.indexOf('v=')>-1)id=u.split('v=')[1].split('&')[0];else{var p=u.split('/');id=p[p.length-1].split('?')[0]}return 'https://www.youtube.com/embed/'+id}
+function vTagLink(l,short){if(!l)return '📎 لینک ثبت نشده';if(isYT(l))return '<iframe src="'+ytE(l)+'" allowfullscreen></iframe>';if(l.indexOf('aparat.com')>-1){var src=l;var m=l.match(/\/v\/([A-Za-z0-9]+)/);if(m)src='https://www.aparat.com/video/video/embed/videohash/'+m[1]+'/vt/frame';return '<iframe src="'+src+'" allowfullscreen allow="autoplay; fullscreen"></iframe>'}if(l.match(/\.mp4($|\?)/i)||l.indexOf('./')==0||l.indexOf('blob:')==0)return '<video class="'+(short?'shortV':'')+'" src="'+l+'" controls playsinline preload="metadata"></video>';return '<a href="'+l+'" target="_blank"><button class="btn">▶ تماشا</button></a>'}
+function fmtSize(b){return (b/1048576).toFixed(1)+' مگ'}
+function typeBadge(t){return t=='short'?'⚡ کوتاه':'🎬 بلند'}
+function isBought(k){return G('fm_bought',[]).indexOf(k)>-1}
+function buyUnlock(k){var b=G('fm_bought',[]);b.push(k);S('fm_bought',b);renderVideos();renderShorts();renderGrades()}
+function likeIt(k){var L=G('fm_likes',{});L[k]=(L[k]||0)+1;S('fm_likes',L);renderVideos();renderShorts()}
+function lockHtml(p,k){var s=getSettings();return '<div class="lockBox">🔒 پولی<br><span class="priceTag">💰 '+p+' تومان</span><p style="font-size:13px">کارت <b dir="ltr">'+s.card+'</b> به‌نام '+s.cardName+'<br>تلگرام <b dir="ltr">'+s.tgId+'</b> <a href="'+s.tgLink+'" target="_blank">تلگرام</a> • <a href="https://t.me/teacher_fatemehmprr" target="_blank">پشتیبانی</a></p><button class="btn" onclick="buyUnlock(\''+k+'\')">پرداخت کردم ✅</button></div>'}
+async function collectAll(){var links=G('fm_links',[]);var files=[];try{files=await dbAll()}catch(e){}files.sort(function(a,b){return b.id-a.id});return {links:links,files:files}}
+function cardHtmlFor(v,play,key){var free=v.free!==false;var L=G('fm_likes',{});var badge='<span class="badge">پایه '+grades[v.g-1]+'</span> <span class="sizeTag">'+typeBadge(v.type||v.vkind||'long')+'</span> '+(free?'<span class="priceTag" style="background:#e0e7ff">🎁 رایگان</span>':'<span class="priceTag">💰 '+(v.price||0)+' تومان</span>');var like='<div style="font-size:12px">❤️ '+(L[key]||0)+' <button class="ghost" onclick="likeIt(\''+key+'\')">لایک</button></div>';if(!free&&!isOwnerCurrent()&&!isBought(key))return '<div class="card">'+badge+'<br><b>'+v.t+'</b><p>'+(v.d||'')+'</p>'+lockHtml(v.price,key)+like+'</div>';return '<div class="card">'+badge+'<br><b>'+v.t+'</b><p>'+(v.d||'')+'</p>'+play+like+'</div>'}
+async function renderVideos(){if(!$('#fGrade'))return;var fg=$('#fGrade').value,ff=$('#fFree').value,q=$('#fQ').value.trim();var data=await collectAll();var h='';data.files.forEach(function(o){if((o.vkind||'long')!='long')return;var free=o.free!==false;if(ff=='free'&&!free)return;if(ff=='paid'&&free)return;if((fg=='all'||o.g==fg)&&(!q||o.t.indexOf(q)>-1))h+=cardHtmlFor(o,'<video src="'+blobUrl(o)+'" controls playsinline></video>','f'+o.id)});data.links.forEach(function(v,i){if((v.type||'long')!='long')return;var free=v.free!==false;if(ff=='free'&&!free)return;if(ff=='paid'&&free)return;if((fg=='all'||v.g==fg)&&(!q||v.t.indexOf(q)>-1))h+=cardHtmlFor(v,vTagLink(v.l,false),'l'+i+'_'+v.g)});$('#allVideos').innerHTML=h||'<div class="card">هنوز ویدیوی بلندی نیست 🍭</div>';var last='';data.links.filter(function(v){return (v.type||'long')=='long'}).slice(0,2).forEach(function(v){last+='<div class="card"><b>'+v.t+'</b>'+vTagLink(v.l,false)+'</div>'});$('#lastV').innerHTML=last||'<div class="card">به‌زودی... از پنل ویدیو بگذار.</div>';var s=getSettings();$('#priceInfo').innerHTML='💳 <b dir="ltr">'+s.card+'</b> ('+s.cardName+') • <b dir="ltr">'+s.tgId+'</b> • <a href="'+s.tgLink+'" target="_blank">تلگرام</a>';try{var est=await navigator.storage.estimate();if(est&&est.usage)$('#storeInfo').textContent='حافظه: '+(est.usage/1048576).toFixed(1)+' مگ'}catch(e){}}
+async function renderShorts(){if(!$('#sGrade'))return;var fg=$('#sGrade').value;var data=await collectAll();var h='';data.links.forEach(function(v,i){if((v.type||'long')!='short')return;if(!(fg=='all'||v.g==fg))return;var key='l'+i+'_'+v.g;var free=v.free!==false;if(!free&&!isOwnerCurrent()&&!isBought(key))h+='<div class="shortCard"><div class="inf"><b>'+v.t+'</b><br>🔒 '+v.price+' تومان<br><button class="btn" onclick="buyUnlock(\''+key+'\')">باز کن</button></div></div>';else h+='<div class="shortCard">'+vTagLink(v.l,true)+'<div class="inf">⚡ '+v.t+'</div></div>'});data.files.forEach(function(o){if((o.vkind||'long')!='short')return;if(!(fg=='all'||o.g==fg))return;h+='<div class="shortCard"><video class="shortV" src="'+blobUrl(o)+'" controls playsinline></video><div class="inf">⚡ '+o.t+'</div></div>'});$('#shortsList').innerHTML=h?'<div class="shortsRow">'+h+'</div>':'<div class="card">کوتاهی نیست.</div>';$('#shortsPreview').innerHTML=data.links.filter(function(v){return (v.type||'long')=='short'}).slice(0,4).map(function(v){return '<div class="shortCard">'+vTagLink(v.l,true)+'<div class="inf">⚡ '+v.t+'</div></div>'}).join('')||'کوتاهی نیست'}
+async function renderGrades(){var q=$('#gSearch').value||'';var data=await collectAll();var h='';grades.forEach(function(g,i){var n=i+1;var c=data.links.filter(function(v){return v.g==n}).length+data.files.filter(function(v){return v.g==n}).length;if(q&&g.indexOf(q)<0)return;h+='<div class="g p'+n+'" onclick="openGrade('+n+')"><div style="font-size:30px">'+['🍎','🍐','🍓','🍇','🍑','🍒','🌈','⭐','🚀','🎓','💡','👑'][i]+'</div><b>پایه '+g+'</b><span>'+c+' ویدیو</span></div>'});$('#gradeGrid').innerHTML=h;openGrade(cur,true)}
+async function openGrade(n,keep){cur=n;$('#gradeTitle').textContent='🎬 پایه '+grades[n-1];var data=await collectAll();var h='';data.files.filter(function(o){return o.g==n}).forEach(function(o){var free=o.free!==false,key='f'+o.id;if(!free&&!isOwnerCurrent()&&!isBought(key))h+='<div class="card"><b>'+o.t+'</b>'+lockHtml(o.price,key)+'</div>';else h+='<div class="card"><b>'+o.t+' ['+typeBadge(o.vkind||'long')+']</b><video src="'+blobUrl(o)+'" controls playsinline></video></div>'});data.links.filter(function(v){return v.g==n}).forEach(function(v){var free=v.free!==false;h+=cardHtmlFor(v,vTagLink(v.l,(v.type||'long')=='short'),'l_'+v.t+v.g)});$('#gradeVideos').innerHTML=h||'<div class="card">هنوز ویدیویی نیست 🍭</div>';if(!keep)$('#gradeTitle').scrollIntoView({behavior:'smooth'})}
+function openPanel(){$('#loginBox').classList.add('hidden');$('#panel').classList.remove('hidden');var u=currentUser();$('#adminWho').textContent=u.f+' '+u.l;loadSettings();renderAdmin()}
+function login(){var f=$('#adFirst').value.trim(),l=$('#adLast').value.trim();if(!f||!l){$('#pwE').textContent='نام و نام خانوادگی';return}if(isOwnerName(f,l)){isAdmin=true;myRole='teacher';myName=f+' '+l;S('stu',{f:f,l:l,g:currentUser().g||'1'});hello();openPanel()}else{$('#pwE').textContent='⛔ فقط فاطمه محمودپور و مجتبی محمدی'}}
+function logout(){isAdmin=false;$('#panel').classList.add('hidden');$('#loginBox').classList.remove('hidden')}
+function addVideoLink(){var t=$('#vT').value.trim(),g=parseInt($('#vG').value),l=$('#vL').value.trim(),d=$('#vD').value,ty=$('#vType').value,fr=$('#vFree').value,pr=parseInt($('#vPrice').value||0);if(!t){$('#vM').textContent='عنوان';return}if(!l){$('#vM').textContent='لینک';return}if(fr=='paid'&&!pr){$('#vM').textContent='قیمت';return}var a=G('fm_links',[]);a.unshift({t:t,g:g,l:l,d:d,type:ty,free:fr=='free',price:pr,dt:Date.now()});S('fm_links',a);$('#vT').value='';$('#vL').value='';$('#vD').value='';$('#vPrice').value='';$('#vM').textContent='✅ ذخیره شد!';renderAdmin();renderVideos();renderShorts();renderGrades()}
+async function addVideoFile(){var f=$('#vF').files[0];if(!f){$('#vFM').textContent='فایل';return}if(f.size>100*1024*1024){$('#vFM').textContent='❌ بیش از ۱۰۰ مگ! لینک بگذار.';return}$('#vFM').textContent='⏳ ذخیره...';try{await dbAdd({t:$('#vT').value.trim()||f.name,g:parseInt($('#vG').value||cur),d:$('#vD').value||'',blob:f,size:f.size,type:f.type,vkind:$('#vType').value||'long',free:$('#vFree').value=='free',price:parseInt($('#vPrice').value||0)});$('#vFM').textContent='✅ شد!';$('#vF').value='';renderAdmin();renderVideos();renderShorts();renderGrades()}catch(e){$('#vFM').textContent='❌ حافظه پر شد.'}}
+async function delLink(i){if(!confirm('حذف؟'))return;var a=G('fm_links',[]);a.splice(i,1);S('fm_links',a);renderAdmin();renderVideos();renderShorts();renderGrades()}
+async function delFile(id){if(!confirm('حذف؟'))return;await dbDel(id);renderAdmin();renderVideos();renderShorts();renderGrades()}
+async function renderAdmin(){var data=await collectAll();var h='';data.files.forEach(function(o){h+='<div class="card"><b>📁 '+o.t+'</b> <span class="sizeTag">'+typeBadge(o.vkind||'long')+' '+fmtSize(o.size)+'</span> '+(o.free===false?'<span class="priceTag">'+o.price+'</span>':'<span class="priceTag" style="background:#e0e7ff">رایگان</span>')+' <button class="ghost" onclick="delFile('+o.id+')">حذف</button></div>'});data.links.forEach(function(v,i){h+='<div class="card"><b>🔗 '+v.t+'</b> <span class="sizeTag">'+typeBadge(v.type||'long')+'</span> '+(v.free===false?'<span class="priceTag">'+v.price+'</span>':'<span class="priceTag" style="background:#e0e7ff">رایگان</span>')+'<p style="font-size:11px" dir="ltr">'+(v.l||'').slice(0,110)+'</p><button class="ghost" onclick="delLink('+i+')">حذف</button></div>'});$('#adminList').innerHTML=h||'ویدیویی نیست';if($('#dashBox'))$('#dashBox').innerHTML='📊 ویدیو: '+data.links.length+' • آنلاین: '+G('fm_online_users',[]).length}
+function renderStories(){var a=G('fm_st',[]);$('#homeStories').innerHTML=a.map(function(s,i){return '<div class="story" onclick="openStory('+i+')"><div class="c"><div class="i" style="background:'+s.c+'">🌸</div></div><span>'+s.t+'</span></div>'}).join('')}
+function openStory(i){var s=G('fm_st',[])[i];if(!s)return;$('#storyBox').style.background=s.c;$('#storyBox').innerHTML='<h3>'+s.t+'</h3><p style="line-height:2">'+s.x+'</p><p style="font-size:12px">👩‍🏫 فاطمه محمودپور • <span dir="ltr">@teacher_fatemehmprr</span></p><button class="btn" onclick="event.stopPropagation();closeStory()">بستن</button>';$('#storyView').style.display='flex'}
+function closeStory(){$('#storyView').style.display='none'}
+function addStory(){var t=$('#sT').value.trim();if(!t)return alert('عنوان');var a=G('fm_st',[]);a.unshift({t:t,c:$('#sC').value,x:'نکته جدید 🍓'});S('fm_st',a);$('#sT').value='';renderStories()}
+function setLive(){S('fm_live',{t:$('#lT').value||'کلاس آنلاین',l:'',d:$('#lD').value||''});alert('ثبت شد ✨');renderLive()}
+function renderLive(){var L=G('fm_live',{t:'',l:'',d:''});var h='<b>'+(L.t||'به‌زودی')+'</b>';if(L.d){var d=Math.ceil((new Date(L.d)-new Date())/86400000);h+='<p>'+(d>0?d+' روز مانده':d==0?'امروزه 🎉':'شروع شده 🔴')+'</p>'}if($('#liveInfo'))$('#liveInfo').innerHTML=h;if($('#homeLive'))$('#homeLive').innerHTML=h;if($('#roomTitleTop'))$('#roomTitleTop').textContent='🍓 '+(L.t||'اتاق شاد ریاضی');renderChat2();renderOnlineUsers();renderPoll()}
+/* اتاق */
+function handlePhoto(inp){var f=inp.files[0];if(!f)return;var rd=new FileReader();rd.onload=function(e){var im=new Image();im.onload=function(){var cv=document.createElement('canvas');cv.width=96;cv.height=96;var cx=cv.getContext('2d');cx.beginPath();cx.arc(48,48,48,0,7);cx.clip();cx.drawImage(im,0,0,96,96);window._tempPhoto=cv.toDataURL('image/jpeg',0.8);var p=$('#onPhotoPrev');p.src=window._tempPhoto;p.style.display='block'};im.src=e.target.result};rd.readAsDataURL(f)}
+function joinOnline(){var f=$('#onFirst').value.trim(),l=$('#onLast').value.trim();if(!f||!l){alert('نام و نام خانوادگی');return}var emo=$('#onEmoji').value;var photo=window._tempPhoto||'';if(isOwnerName(f,l)){myRole='teacher';isAdmin=true}else myRole='student';myName=f+' '+l;myAv=emo;S('stu',{f:f,l:l,g:currentUser().g||'1'});var u=G('fm_online_users',[]);u=u.filter(function(x){return x.n!==myName});u.push({n:myName,role:myRole,av:emo,ph:photo,time:new Date().toLocaleTimeString('fa-IR')});S('fm_online_users',u);$('#joinBox').classList.add('hidden');$('#roomBox').classList.remove('hidden');if(myRole=='teacher')$('#teacherTools').style.display='block';else $('#teacherTools').style.display='none';var c=G('fm_online_chat',[]);c.push({n:'سیستم 🤖',t:myName+' وارد شد 👋 ('+(myRole=='teacher'?'👑 معلم':'🧒 دانش‌آموز')+')'});S('fm_online_chat',c);joinT=Date.now();if(timerIv)clearInterval(timerIv);timerIv=setInterval(function(){var s=Math.floor((Date.now()-joinT)/1000);var m=String(Math.floor(s/60)).padStart(2,'0'),ss=String(s%60).padStart(2,'0');$('#roomTimer').textContent=m+':'+ss},1000);hello();renderChat2();renderOnlineUsers();if(myRole=='teacher')teacherCam()}
+function leaveOnline(){var u=G('fm_online_users',[]);u=u.filter(function(x){return x.n!==myName});S('fm_online_users',u);$('#roomBox').classList.add('hidden');$('#joinBox').classList.remove('hidden');if(myStream){try{myStream.getTracks().forEach(function(t){t.stop()})}catch(e){}myStream=null}if($('#myVid'))$('#myVid').srcObject=null;if(timerIv)clearInterval(timerIv);renderOnlineUsers()}
+function renderOnlineUsers(){var u=G('fm_online_users',[]);if(!$('#onlineUsers'))return;$('#uNum').textContent=u.length;$('#roomCount').textContent=u.length+' نفر';$('#onlineUsers').innerHTML=u.length?u.map(function(x,i){var pic=x.ph?'<img src="'+x.ph+'">':'<div class="uAv">'+(x.av||'🍓')+'</div>';var kick=(myRole=='teacher'&&x.n!==myName)?' <button class="ghost" onclick="kickUser('+i+')">اخراج</button>':'';return '<div class="uCard">'+pic+'<div style="flex:1"><b>'+x.n+'</b><br><small>'+(x.role=='teacher'?'👑 مدیر / معلم':'🧒 دانش‌آموز')+' • '+x.time+'</small></div>'+kick+'</div>'}).join(''):'کسی نیست — تو اولین نفری!';var att=G('fm_att',[]);if(att.length){var names=u.map(function(x){return x.n});var abs=att.filter(function(a){return names.indexOf(a.n)<0});$('#absentBox').innerHTML=abs.length?abs.map(function(a){return '❌ '+a.n}).join('<br>'):'همه اومدن 🎉'}else{$('#absentBox').innerHTML=u.length?'لیست کلاس ثبت نشده، ولی این‌ها اومدن 👆':'—'}var hh=G('fm_hands',[]);$('#handsBox').innerHTML=hh.length?'✋ دست‌ها: '+hh.join(' ، '):'';if($('#teacherGate'))$('#teacherGate').innerHTML=isOwnerCurrent()?'<div class="ownerCard">👑 مالکی، همه بازه.</div>':'<div class="stuCard">دانش‌آموزی. معلم فقط فاطمه محمودپور و مجتبی محمدی.</div>';renderTalk()}
+function renderTalk(){var t=G('fm_talk',null);if(!$('#talkBar'))return;if(t&&(Date.now()-t.time)<15000){$('#talkBar').innerHTML='🔴🎙️ <b>'+t.n+'</b> داره حرف می‌زنه... بچه‌ها گوش کنین! 🎧';$('#talkBar').style.background='#fecaca'}else{$('#talkBar').innerHTML='😴 هنوز معلم حرف نمی‌زند — ویس‌های پایین را گوش بده 🎧';$('#talkBar').style.background='#fef3c7'}}
+setInterval(function(){renderTalk()},3000);
+function kickUser(i){if(myRole!=='teacher')return;var u=G('fm_online_users',[]);var r=u.splice(i,1);S('fm_online_users',u);var c=G('fm_online_chat',[]);c.push({n:'سیستم 🤖',t:r[0].n+' رفت بیرون'});S('fm_online_chat',c);renderOnlineUsers();renderChat2()}
+function kickAllStu(){if(!isOwnerCurrent())return;var u=G('fm_online_users',[]).filter(function(x){return x.role=='teacher'});S('fm_online_users',u);renderOnlineUsers()}
+function raiseHand(){if(!myName){alert('اول وارد شو');return}var h=G('fm_hands',[]);if(h.indexOf(myName)<0)h.push(myName);S('fm_hands',h);renderOnlineUsers()}
+function clearHands(){S('fm_hands',[]);renderOnlineUsers()}
+function saveAttFromOnline(){if(!isOwnerCurrent())return alert('فقط مالک');var u=G('fm_online_users',[]);var a=G('fm_att',[]);u.forEach(function(x){if(!a.find(function(y){return y.n===x.n}))a.push({n:x.n,ok:true})});S('fm_att',a);attRen();alert('✅ ثبت شد!')}
+var myStream=null,micOn=true,camOn=true,talking=false;
+async function startCam(){try{myStream=await navigator.mediaDevices.getUserMedia({video:true,audio:true});$('#myVid').srcObject=myStream;$('#micState').textContent='🎙️ روشن شدم';if(myRole=='teacher')$('#teacherVid').srcObject=myStream}catch(e){alert('دوربین باز نشد')}}
+async function teacherCam(){try{var st=await navigator.mediaDevices.getUserMedia({video:true,audio:true});$('#teacherVid').srcObject=st;if(myRole=='teacher'){myStream=st;$('#myVid').srcObject=st}}catch(e){}}
+function toggleMicTop(){if(!myStream){startCam();return}micOn=!micOn;try{myStream.getAudioTracks().forEach(function(t){t.enabled=micOn})}catch(e){}if(myRole=='teacher'){talking=micOn;S('fm_talk',{n:myName,time:Date.now()});renderTalk()}alert(micOn?'🎙️ میکروفون روشن':'🔇 بسته')}
+async function shareScr(){try{var st=await navigator.mediaDevices.getDisplayMedia({video:true});$('#myVid').srcObject=st;if(myRole=='teacher')$('#teacherVid').srcObject=st}catch(e){}}
+function teacherTalk(){if(myRole!=='teacher'&&!isAdmin)return alert('فقط معلم');talking=!talking;S('fm_talk',{n:myName,time:talking?Date.now():0});renderTalk();if(talking)startCam()}
+function addEmoji(e){$('#chatI2').value+=e;$('#chatI2').focus()}
+function renderChat2(){var c=G('fm_online_chat',[]);if(!$('#chatBox2'))return;$('#chatBox2').innerHTML=c.slice(-30).map(function(m){if(m.type=='voice')return '<div><b>'+m.n+':</b> 🎙️ ویس<div><audio src="'+m.audio+'" controls></audio></div></div>';return '<div><b>'+m.n+':</b> '+m.t+'</div>'}).join('')||'<div>سلام! 👋</div>';$('#chatBox2').scrollTop=9999}
+function sendChat2(){var t=$('#chatI2').value.trim();if(!t)return;if(!myName){var s=currentUser();myName=(s.f+' '+s.l).trim()||'دانش‌آموز'}var c=G('fm_online_chat',[]);c.push({n:myName+(myRole=='teacher'?' 👑':''),t:t});S('fm_online_chat',c);$('#chatI2').value='';renderChat2()}
+function clearChat2(){if(!isOwnerCurrent())return;S('fm_online_chat',[]);renderChat2()}
+var rec=null,recChunks=[],recStr=null;
+async function recVoiceToggle(){if(rec&&rec.state=='recording'){rec.stop();return}try{recStr=await navigator.mediaDevices.getUserMedia({audio:true});rec=new MediaRecorder(recStr);recChunks=[];rec.ondataavailable=function(e){if(e.data.size)recChunks.push(e.data)};rec.onstop=function(){var b=new Blob(recChunks,{type:'audio/webm'});var r=new FileReader();r.onload=function(){var c=G('fm_online_chat',[]);c.push({n:myName+(myRole=='teacher'?' 👑 معلم':'')+' 🎙️',t:'ویس',type:'voice',audio:r.result});S('fm_online_chat',c);renderChat2();try{recStr.getTracks().forEach(function(t){t.stop()})}catch(e){}$('#recBtn').textContent='🎙️ ضبط ویس'};r.readAsDataURL(b)};rec.start();$('#recBtn').textContent='⏹️ بزن تموم شه'}catch(e){alert('میکروفون باز نشد')}}
+function newPoll(){if(!isOwnerCurrent())return alert('فقط مالک');var q=$('#pollQ').value.trim(),a=$('#pollA').value.trim(),b=$('#pollB').value.trim();if(!q||!a||!b)return alert('سوال + ۲ گزینه');S('fm_poll',{q:q,a:a,b:b,va:0,vb:0});renderPoll()}
+function votePoll(i){var p=G('fm_poll',null);if(!p)return;if(i==0)p.va++;else p.vb++;S('fm_poll',p);renderPoll()}
+function renderPoll(){if(!$('#pollBox'))return;var p=G('fm_poll',null);if(!p){$('#pollBox').innerHTML='نظرسنجی نیست.';return}$('#pollBox').innerHTML='<b>📊 '+p.q+'</b><div class="toolbar"><button class="btn" onclick="votePoll(0)">'+p.a+' ('+p.va+')</button><button class="ghost" onclick="votePoll(1)">'+p.b+' ('+p.vb+')</button></div>'}
+/* تخته */
+var lb=$('#liveBoard'),lx=lb.getContext('2d'),ld=false,sx=0,sy=0,snap=null,undoStack=[];
+lx.lineCap='round';lx.lineJoin='round';
+function setTool(t,el){boardTool=t;document.querySelectorAll('#vTools .toolBtn').forEach(function(b){b.classList.remove('on')});if(el)el.classList.add('on');if(t=='text'){var tx=prompt('متن را بنویس:');if(tx){lx.fillStyle=$('#lbColor').value;lx.font='24px Tahoma';lx.fillText(tx,120,120);pushUndo()}}}
+function boardModeToggle(){boardDark=!boardDark;lb.classList.toggle('dark',boardDark)}
+function pushUndo(){try{undoStack.push(lx.getImageData(0,0,lb.width,lb.height));if(undoStack.length>20)undoStack.shift()}catch(e){}}
+function undoBoard(){var p=undoStack.pop();if(p)lx.putImageData(p,0,0)}
+function lbP(e){var r=lb.getBoundingClientRect();var cx=e.touches?e.touches[0].clientX:e.clientX;var cy=e.touches?e.touches[0].clientY:e.clientY;return [(cx-r.left)*lb.width/r.width,(cy-r.top)*lb.height/r.height]}
+lb.onmousedown=lb.ontouchstart=function(e){if(myRole!=='teacher'&&!isAdmin){alert('✋ فقط فاطمه محمودپور و مجتبی محمدی می‌نویسن');return}var a=lbP(e);sx=a[0];sy=a[1];ld=true;pushUndo();try{snap=lx.getImageData(0,0,lb.width,lb.height)}catch(e){snap=null}if(boardTool=='pen'||boardTool=='hi'||boardTool=='er'){lx.beginPath();lx.moveTo(sx,sy)}};
+window.addEventListener('mouseup',function(){ld=false});
+lb.onmousemove=lb.ontouchmove=function(e){if(!ld)return;if(e.preventDefault)e.preventDefault();var a=lbP(e);var col=$('#lbColor').value,sz=parseInt($('#lbSize').value);if(boardTool=='pen'){lx.globalAlpha=1;lx.strokeStyle=col;lx.lineWidth=sz;lx.lineTo(a[0],a[1]);lx.stroke()}else if(boardTool=='hi'){lx.globalAlpha=0.35;lx.strokeStyle=col;lx.lineWidth=sz*3;lx.lineTo(a[0],a[1]);lx.stroke();lx.globalAlpha=1}else if(boardTool=='er'){lx.globalAlpha=1;lx.strokeStyle=boardDark?'#171321':'#ffffff';lx.lineWidth=sz*3;lx.lineTo(a[0],a[1]);lx.stroke()}else{try{if(snap)lx.putImageData(snap,0,0)}catch(e){}lx.globalAlpha=1;lx.strokeStyle=col;lx.lineWidth=sz;lx.beginPath();if(boardTool=='line'){lx.moveTo(sx,sy);lx.lineTo(a[0],a[1]);lx.stroke()}else if(boardTool=='rect'){lx.strokeRect(sx,sy,a[0]-sx,a[1]-sy)}else if(boardTool=='cir'){var rx=Math.abs(a[0]-sx)/2,ry=Math.abs(a[1]-sy)/2;lx.ellipse((sx+a[0])/2,(sy+a[1])/2,rx,ry,0,0,7);lx.stroke()}}};
+lb.onmouseup=function(e){ld=false;if(boardTool=='text'){var tx=prompt('متن:');if(tx){lx.fillStyle=$('#lbColor').value;lx.font='24px Tahoma';var a=lbP(e);lx.fillText(tx,a[0],a[1]);pushUndo()}}};
+function lbClear(){if(myRole!=='teacher'&&!isAdmin)return alert('فقط معلم');lx.clearRect(0,0,lb.width,lb.height);pushUndo()}
+function lbSave(){var a=document.createElement('a');a.download='board.png';a.href=lb.toDataURL();a.click()}
+var bC=$('#board'),bx=bC.getContext('2d'),dr=false,bMode='pen';bx.lineCap='round';
+function bP(e){var r=bC.getBoundingClientRect();var cx=e.touches?e.touches[0].clientX:e.clientX;var cy=e.touches?e.touches[0].clientY:e.clientY;return [(cx-r.left)*bC.width/r.width,(cy-r.top)*bC.height/r.height]}
+bC.onmousedown=bC.ontouchstart=function(e){dr=true;var a=bP(e);bx.beginPath();bx.moveTo(a[0],a[1])};
+window.onmouseup=function(){dr=false};
+bC.onmousemove=bC.ontouchmove=function(e){if(!dr)return;if(e.preventDefault)e.preventDefault();var a=bP(e);bx.strokeStyle=bMode=='er'?'#ffffff':$('#bColor').value;bx.lineWidth=bMode=='er'?18:$('#bSize').value;bx.lineTo(a[0],a[1]);bx.stroke()};
+function bClear(){bx.clearRect(0,0,bC.width,bC.height)}
+function bSave(){var a=document.createElement('a');a.download='takhte.png';a.href=bC.toDataURL();a.click()}
+function bText(){var t=prompt('متن:');if(!t)return;bx.fillStyle=$('#bColor').value;bx.font='24px Tahoma';bx.fillText(t,60,80)}
+function attAdd(){if(!isOwnerCurrent())return alert('فقط مالک');var n=$('#attN').value.trim();if(!n)return;var a=G('fm_att',[]);a.push({n:n,ok:true});S('fm_att',a);$('#attN').value='';attRen()}
+function attRen(){var a=G('fm_att',[]);$('#attList').innerHTML=a.map(function(x,i){return '<div class="att"><span>'+(x.ok?'✅ ':'❌ ')+x.n+'</span><span><button class="ghost" onclick="attT('+i+')">حاضر/غایب</button> <button class="ghost" onclick="attD('+i+')">حذف</button></span></div>'}).join('')||'خالی';renderOnlineUsers()}
+function attT(i){var a=G('fm_att',[]);a[i].ok=!a[i].ok;S('fm_att',a);attRen()}
+function attD(i){var a=G('fm_att',[]);a.splice(i,1);S('fm_att',a);attRen()}
+function scAdd(){if(!isOwnerCurrent())return alert('فقط مالک');var n=$('#scN').value.trim(),v=$('#scV').value;if(!n||!v)return;var a=G('fm_sc',[]);a.push({n:n,v:parseFloat(v)});S('fm_sc',a);scRen()}
+function scRen(){var a=G('fm_sc',[]);$('#scList').innerHTML=a.map(function(x){return '<div class="att"><span>'+x.n+'</span><b>'+x.v+' از ۲۰</b></div>'}).join('')||'نمره‌ای نیست';var t=[...a].sort(function(x,y){return y.v-x.v}).slice(0,3);$('#topList').innerHTML=t.length?'<p>🏆 '+t.map(function(x){return x.n+' ('+x.v+')'}).join(' ، ')+'</p>':'';var sub=G('fm_sub',[]);if($('#subAdmin'))$('#subAdmin').innerHTML=sub.slice(-10).map(function(x){return '<div class="att"><span><b>'+x.n+'</b><br>'+x.t+'</span></div>'}).join('')||'تکلیفی نیست'}
+function hwAdd(){if(!isOwnerCurrent())return alert('فقط مالک');var t=$('#hT').value.trim();if(!t)return;var a=G('fm_hw',[]);a.unshift({t:t});S('fm_hw',a);$('#hT').value='';renHW()}
+function renHW(){var a=G('fm_hw',[]);$('#stuHW').innerHTML='<h2>📝 تکلیف‌ها</h2>'+a.map(function(x){return '<div class="card" style="background:#fffbef">📝 '+x.t+'</div>'}).join('');$('#subList').innerHTML='ارسال‌ها: '+G('fm_sub',[]).length+' ✅'}
+function subSend(){var n=$('#subN').value.trim(),t=$('#subT').value.trim();if(!n||!t){$('#subO').textContent='اسم و جواب';return}var a=G('fm_sub',[]);a.push({n:n,t:t});S('fm_sub',a);$('#subO').textContent='✅ ارسال شد!';renHW();scRen()}
+var mA=0,mB=0;function mulNew(){mA=Math.floor(Math.random()*9)+2;mB=Math.floor(Math.random()*9)+2;$('#mulQ').textContent=mA+' × '+mB+' = ؟';$('#mulO').textContent=''}mulNew();
+function mulCheck(){var v=parseInt($('#mulA').value);$('#mulO').textContent=v===mA*mB?'🎉 آفرین!':'😅 '+mA*mB+' بود';if(v===mA*mB)setTimeout(mulNew,1000)}
+function doCalc(){try{$('#cO').textContent='= '+Function('return '+$('#cI').value)()}catch(e){$('#cO').textContent='غلطه'}}
+function doFra(){var a=parseFloat($('#frA').value),b=parseFloat($('#frB').value);if(!b){$('#frO').textContent='مخرج صفر';return}$('#frO').textContent=(a/b)+' • '+((a/b*100).toFixed(1))+'٪'}
+function doShape(){var s=$('#shS').value,a=parseFloat($('#shA').value),b=parseFloat($('#shB').value),r=0;if(s=='sq')r=a*a;if(s=='rec')r=a*b;if(s=='tri')r=a*b/2;if(s=='cir')r=3.14*a*a;$('#shO').textContent='= '+r}
+function quizNew(){var q='';for(var i=0;i<5;i++){var a=Math.floor(Math.random()*9)+2,b=Math.floor(Math.random()*9)+2;q+='<div class="att"><span>'+a+' × '+b+' = </span><input data-a="'+(a*b)+'" type="number" style="max-width:90px" class="qA"></div>'}q+='<button class="btn" onclick="quizCh()">تصحیح ✅</button><p id="qR"></p>';$('#quizBox').innerHTML=q}
+function quizCh(){var ok=0;document.querySelectorAll('.qA').forEach(function(i){if(parseInt(i.value)==parseInt(i.dataset.a))ok++});$('#qR').textContent=ok+' از ۵ '+(ok==5?'🎉 عالی!':'🌸 تلاش')}
+$('#myNote').value=G('fm_note','');$('#myNote').oninput=function(){S('fm_note',$('#myNote').value)};
+hello();openDB().then(function(){renderGrades();renderVideos();renderShorts();renderStories();renderLive();attRen();scRen();renHW();loadSettings()});
+</script>
+</body>
+</html>
